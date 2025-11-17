@@ -1,0 +1,83 @@
+*{
+    font-family: sans-serif;
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 35px;
+}
+
+.name{
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+nav{
+    display: flex;
+    gap: 40px;
+}
+
+nav a{
+    color: black;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+nav a:hover{
+    text-decoration: underline;
+}
+
+nav a:active{
+    color: grey;
+    text-decoration: none;
+}
+
+button{
+    width: 100px;
+    height: 50px;
+    font-size: 15px;
+    padding: 6px;
+    border: none;
+    border-radius: 10px;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: rgb(22, 16, 16);
+}
+
+button:active{
+    color: gray;
+}
+
+.hero{
+    text-align: center;
+    margin-top: 200px;
+    font-size: 22px;
+}
+
+.dark-mode{
+    color: white;
+    background-color: black;
+}
+
+.dark-mode .name, .dark-mode nav a{
+    color: white;
+}
+
+.dark-mode button{
+    background-color: white;
+    color: black;
+}
+
+.light-mode{
+    color: rgb(11, 9, 9);
+    background-color: white;
+}
